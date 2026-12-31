@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:50:42.421Z",
+  "updatedAt": "2026-12-31T08:51:25.098Z",
   "items": [
     {
       "id": "news-1798707042292-6d0397",
@@ -10,10 +10,10 @@
       "category": "Update",
       "date": "2026-12-31",
       "image": "https://raw.githubusercontent.com/lindeskyt/Evermoon-web-fixed/main/uploads/evernews/1000169114-1798707038705-438fa1.jpg",
-      "status": "draft",
+      "status": "published",
       "author": "lindeskyt",
       "createdAt": "2026-12-31T08:50:42.292Z",
-      "updatedAt": "2026-12-31T08:50:42.292Z"
+      "updatedAt": "2026-12-31T08:51:25.098Z"
     },
     {
       "id": "news-1798707001732-e7008c",
