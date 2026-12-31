@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:30:45.748Z",
+  "updatedAt": "2026-12-31T08:52:55.228Z",
   "wealthIntegration": {
     "connected": false,
     "source": "unconfigured",
@@ -18,9 +18,9 @@
     },
     {
       "playerName": "Indogerng",
-      "points": 5093,
-      "lastReason": "Au ahhh",
-      "updatedAt": "2026-12-31T08:30:45.748Z"
+      "points": 0,
+      "lastReason": "Karena melakukan pelunasan",
+      "updatedAt": "2026-12-31T08:52:55.228Z"
     }
   ]
 }
