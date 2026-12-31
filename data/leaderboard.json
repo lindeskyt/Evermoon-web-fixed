@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:21:41.992Z",
+  "updatedAt": "2026-12-31T08:30:45.748Z",
   "wealthIntegration": {
     "connected": false,
     "source": "unconfigured",
@@ -15,6 +15,12 @@
       "points": 999,
       "lastReason": "Karena gw owner",
       "updatedAt": "2026-12-31T04:21:41.992Z"
+    },
+    {
+      "playerName": "Indogerng",
+      "points": 5093,
+      "lastReason": "Au ahhh",
+      "updatedAt": "2026-12-31T08:30:45.748Z"
     }
   ]
 }
