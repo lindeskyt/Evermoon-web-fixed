@@ -1,6 +1,15 @@
 {
   "news": [],
-  "articles": [],
+  "articles": [
+    {
+      "id": "articles-1798705750172",
+      "title": "Halo",
+      "summary": "Testing",
+      "tag": "Umum",
+      "date": "2026-12-31",
+      "icon": ""
+    }
+  ],
   "announcements": [],
   "events": []
 }
