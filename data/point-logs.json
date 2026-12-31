@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:30:45.748Z",
+  "updatedAt": "2026-12-31T08:52:55.228Z",
   "logs": [
+    {
+      "id": "log-1798707175351-f9fea0",
+      "playerName": "Indogerng",
+      "action": "subtract",
+      "amount": 5093,
+      "previousPoints": 5093,
+      "newPoints": 0,
+      "reason": "Karena melakukan pelunasan",
+      "admin": "lindeskyt",
+      "timestamp": "2026-12-31T08:52:55.228Z"
+    },
     {
       "id": "log-1798705845897-b1229b",
       "playerName": "Indogerng",
