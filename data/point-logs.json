@@ -1,5 +1,17 @@
 {
   "version": 1,
-  "updatedAt": null,
-  "logs": []
+  "updatedAt": "2026-12-31T04:21:41.992Z",
+  "logs": [
+    {
+      "id": "log-1798690902117-9950af",
+      "playerName": "lindeskyt",
+      "action": "add",
+      "amount": 999,
+      "previousPoints": 0,
+      "newPoints": 999,
+      "reason": "Karena gw owner",
+      "admin": "lindeskyt",
+      "timestamp": "2026-12-31T04:21:41.992Z"
+    }
+  ]
 }
