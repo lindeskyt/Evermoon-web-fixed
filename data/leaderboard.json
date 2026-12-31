@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-31T04:21:41.992Z",
   "wealthIntegration": {
     "connected": false,
     "source": "unconfigured",
@@ -9,5 +9,12 @@
     "note": "Integrasi ekonomi real-time dari server Minecraft Bedrock belum terhubung. Tidak ada data dummy yang ditampilkan di leaderboard produksi."
   },
   "wealthFeed": [],
-  "internalPoints": []
+  "internalPoints": [
+    {
+      "playerName": "lindeskyt",
+      "points": 999,
+      "lastReason": "Karena gw owner",
+      "updatedAt": "2026-12-31T04:21:41.992Z"
+    }
+  ]
 }
