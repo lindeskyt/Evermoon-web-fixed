@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:52:55.228Z",
+  "updatedAt": "2026-12-31T08:53:16.358Z",
   "logs": [
+    {
+      "id": "log-1798707196467-ec922b",
+      "playerName": "lindeskyt",
+      "action": "subtract",
+      "amount": 999,
+      "previousPoints": 999,
+      "newPoints": 0,
+      "reason": "Au ahhh",
+      "admin": "lindeskyt",
+      "timestamp": "2026-12-31T08:53:16.358Z"
+    },
     {
       "id": "log-1798707175351-f9fea0",
       "playerName": "Indogerng",
