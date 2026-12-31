@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:51:42.712Z",
+  "updatedAt": "2026-12-31T08:51:46.440Z",
   "items": [
-    {
-      "id": "news-1798707001732-e7008c",
-      "title": "Testing gambar",
-      "description": "Hmm",
-      "content": "Hmm",
-      "category": "Update",
-      "date": "2026-12-31",
-      "image": "",
-      "status": "published",
-      "author": "lindeskyt",
-      "createdAt": "2026-12-31T08:50:01.732Z",
-      "updatedAt": "2026-12-31T08:50:01.732Z"
-    },
     {
       "id": "news-1798706063122-53e759",
       "title": "EverNews Resmi Rilis",
