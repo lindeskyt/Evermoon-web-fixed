@@ -1,5 +1,19 @@
 {
   "version": 1,
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-31T08:27:21.295Z",
+  "items": [
+    {
+      "id": "news-1798705641077-02f736",
+      "title": "EverNews Resmi Rilis",
+      "description": "Testing ae",
+      "content": "Testing ae",
+      "category": "Server",
+      "date": "2026-12-31",
+      "image": "",
+      "status": "draft",
+      "author": "lindeskyt",
+      "createdAt": "2026-12-31T08:27:21.076Z",
+      "updatedAt": "2026-12-31T08:27:21.076Z"
+    }
+  ]
 }
